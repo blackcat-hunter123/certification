@@ -1,0 +1,241 @@
+/* ============================================
+   Professional styling for the certificate site
+   Palette: deep navy + slate + warm gold accent
+   Fonts: Poppins (headings) + Inter (body)
+   ============================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap');
+
+:root {
+  --navy: #0b2140;
+  --navy-deep: #071730;
+  --slate: #4b5b70;
+  --slate-light: #8896a8;
+  --gold: #c9a227;
+  --gold-light: #e8cf7c;
+  --paper: #f6f7fa;
+  --card: #ffffff;
+  --line: #e3e7ee;
+  --success: #1f8a5f;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', Arial, sans-serif;
+  background-color: var(--paper);
+  color: #1c2534;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3 {
+  font-family: 'Poppins', 'Inter', sans-serif;
+}
+
+/* ---------- Navigation ---------- */
+
+nav {
+  background-color: var(--navy);
+  color: #ffffff;
+  padding: 22px 20px;
+  text-align: center;
+  border-bottom: 3px solid var(--gold);
+}
+
+nav h1 {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+/* ---------- Main / Intro ---------- */
+
+main {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 20px 60px;
+}
+
+.intro {
+  background-color: var(--card);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--gold);
+  border-radius: 8px;
+  padding: 22px 26px;
+  margin: 30px 0 40px;
+  box-shadow: 0 4px 14px rgba(11, 33, 64, 0.06);
+}
+
+.intro p {
+  margin: 0;
+  color: var(--slate);
+  font-size: 15px;
+}
+
+h2.section-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--navy);
+  margin: 0 0 24px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+h2.section-title::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--line);
+}
+
+/* ---------- Certificate grid ---------- */
+
+.cert-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+.cert-card {
+  background-color: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 10px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+  position: relative;
+}
+
+.cert-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(11, 33, 64, 0.10);
+  border-color: var(--gold);
+}
+
+.cert-category {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: var(--navy);
+  background-color: #eaf0f8;
+  padding: 4px 10px;
+  border-radius: 20px;
+  margin-bottom: 12px;
+}
+
+.cert-card h3 {
+  margin: 0 0 8px 0;
+  font-size: 19px;
+  font-weight: 600;
+  color: #101828;
+  line-height: 1.35;
+}
+
+.cert-issuer {
+  margin: 0 0 4px 0;
+  font-weight: 600;
+  color: var(--navy);
+  font-size: 14px;
+}
+
+.cert-date {
+  margin: 0 0 14px 0;
+  font-size: 13px;
+  color: var(--slate-light);
+}
+
+.cert-id {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12px;
+  color: var(--slate);
+  background-color: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  padding: 6px 10px;
+  margin: 0 0 14px 0;
+  display: inline-block;
+}
+
+.cert-skills {
+  margin: 0 0 18px 0;
+  padding: 0;
+  list-style: none;
+  font-size: 12px;
+}
+
+.cert-skills li {
+  display: inline-block;
+  background-color: #f0f3f8;
+  color: var(--slate);
+  border-radius: 5px;
+  padding: 4px 10px;
+  margin: 0 6px 6px 0;
+  font-weight: 500;
+}
+
+.cert-image {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  margin-bottom: 14px;
+  display: block;
+}
+
+.verify-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: var(--navy);
+  color: #ffffff;
+  text-decoration: none;
+  padding: 9px 16px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  transition: background-color 0.15s ease;
+}
+
+.verify-link::before {
+  content: "✓";
+  color: var(--gold-light);
+  font-weight: 700;
+}
+
+.verify-link:hover {
+  background-color: #123258;
+}
+
+/* ---------- Footer ---------- */
+
+footer {
+  background-color: var(--navy-deep);
+  text-align: center;
+  padding: 28px 20px;
+  color: #a9b8cc;
+  font-size: 14px;
+}
+
+footer a {
+  color: var(--gold-light);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 600px) {
+  nav h1 {
+    font-size: 22px;
+  }
+}
